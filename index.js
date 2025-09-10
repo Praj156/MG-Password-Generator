@@ -11,13 +11,13 @@ let randomIndex =0
 pwdOneEl.textContent=""
 pwdTwoEl.textContent=""
 
-  for(let i=0; i< 8; i++)
+  for(let i=0; i< 10; i++)
   {
     randomIndex = getRandomNumber()
     pwdOneEl.textContent += characters[randomIndex] 
   }
 
-  for(let i=0; i< 8; i++)
+  for(let i=0; i< 10; i++)
   {
     randomIndex = getRandomNumber()
     pwdTwoEl.textContent += characters[randomIndex] 
